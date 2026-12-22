@@ -7,6 +7,10 @@
 [![Python 3.13+][python-version]][python-config]
 [![Development status: beta][project-status]][python-config]
 [![License: MIT][license-badge]][license]
+[![DOI][zenodo-badge]][zenodo]
+
+[zenodo-badge]: https://zenodo.org/badge/DOI/10.5281/zenodo.25516965.svg
+[zenodo]: https://doi.org/10.5281/zenodo.25516965
 
 [build-badge]: https://github.com/Kautenja/limit-order-book/actions/workflows/ci.yml/badge.svg
 [build-server]: https://github.com/Kautenja/limit-order-book/actions/workflows/ci.yml
@@ -303,6 +307,8 @@ when referring to measurements.
   year = {2019},
 }
 ```
+
+The [Zenodo software archive][zenodo] links all releases under one DOI.
 
 ## Licensing
 
