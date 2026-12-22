@@ -1,0 +1,22 @@
+{
+  "title": "Limit Order Book: A Price-Time Priority Matching Engine for C++, C, and Python",
+  "upload_type": "software",
+  "description": "limit-order-book is a header-only C++ limit order book with a price-time priority matching policy for reception of market data streams, a C API compiled into a shared library, and a Python package that binds C++ directly through Cython.",
+  "creators": [
+    {
+      "name": "Kauten, Christian",
+      "affiliation": "Arhythmetic Units",
+      "orcid": "0000-0002-5703-4696"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "limit order book",
+    "matching engine",
+    "market microstructure",
+    "price-time priority",
+    "C++",
+    "Python"
+  ],
+  "language": "eng"
+}

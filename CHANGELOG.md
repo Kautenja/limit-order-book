@@ -5,6 +5,11 @@ Notable changes to `limit-order-book` are collected here. Entries before
 against the tagged sources and commit history. Dates through 2.0.0 are the
 PyPI upload dates, or the tag date for releases that were not uploaded.
 
+## 3.1.1 (2026-12-22)
+
+-   Add Zenodo metadata and link Christian Kauten’s ORCID in the software
+    citation. The matching engine and package APIs are unchanged.
+
 ## 3.1.0 (2026-10-19)
 
 **Breaking changes:**
